@@ -1,0 +1,10 @@
+# sass's optional @parcel/watcher builds a native file watcher used only by
+# `sass --watch`; Vite compiles the SCSS itself, so its build stays off.
+allowBuilds:
+  '@parcel/watcher': false
+
+# The latest conventionalcommits preset renders release notes only with
+# conventional-changelog-writer 9, and the latest release-notes-generator and
+# commit-analyzer still ask for 8. Drop this once they take 9.
+overrides:
+  conventional-changelog-writer: ^9.3.0
