@@ -36,4 +36,10 @@ export default tseslint.config(
       globals: { ...globals.browser, ...globals.node },
     },
   },
+  {
+    files: ['release/**/*.js', '*.{js,ts}'],
+    languageOptions: {
+      globals: globals.node,
+    },
+  },
 );
